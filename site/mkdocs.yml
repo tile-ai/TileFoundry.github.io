@@ -86,7 +86,7 @@ nav:
       - "The TileFoundry Schedule: Built for Agents to Solve": blog/schedule-built-for-agents-to-solve.md
   - Talk:
       - talk/index.md
-      - Meet AI Compiler Workshop: talk/meet-ai-compiler-workshop/index.html
+      - "TileFoundry: An AI Compiler for Agents": talk/tilefoundry-2026-12/index.html
   - Tutorial:
       - Overview: tutorial/index.md
       - Describing a published step: tutorial/migrate.md
