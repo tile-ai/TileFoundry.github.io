@@ -556,7 +556,7 @@ body,
 
 .tf-card-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.15rem;
   margin: 1.3rem 0 3rem;
 }
@@ -571,7 +571,8 @@ body,
 }
 
 .tf-card:nth-child(2) { border-color: var(--tf-blue); }
-.tf-card:nth-child(3) { border-color: var(--tf-red); }
+.tf-card:nth-child(3) { border-color: var(--tf-graphite); }
+.tf-card:nth-child(4) { border-color: var(--tf-red); }
 .tf-card:hover { color: var(--tf-red); }
 .tf-card strong,
 .tf-card small { display: block; }
@@ -777,6 +778,7 @@ body,
 }
 
 @media screen and (max-width: 60em) {
+  .tf-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media screen and (max-width: 44.9375em) {

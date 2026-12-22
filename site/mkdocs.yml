@@ -76,7 +76,7 @@ extra_javascript:
 extra_css:
   # The query is a cache buster: this path carries no build fingerprint the
   # way the theme's own assets do, so bump it whenever the stylesheet changes.
-  - stylesheets/extra.css?v=20261030
+  - stylesheets/extra.css?v=20261222
 
 nav:
   - Home: index.md
@@ -84,6 +84,9 @@ nav:
       - blog/index.md
       - AI Compilers in the Agentic Era: blog/AI-compilers-in-the-agentic-era.md
       - "The TileFoundry Schedule: Built for Agents to Solve": blog/schedule-built-for-agents-to-solve.md
+  - Talk:
+      - talk/index.md
+      - Meet AI Compiler Workshop: talk/meet-ai-compiler-workshop/index.html
   - Tutorial:
       - Overview: tutorial/index.md
       - Describing a published step: tutorial/migrate.md
